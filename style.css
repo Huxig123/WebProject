@@ -5,7 +5,7 @@
    ========================================================== */
 @font-face {
   font-family: "Montserrat";
-  src: url("../fonts/montserrat.woff") format("woff");
+  src: url("montserrat.woff") format("woff");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -156,7 +156,7 @@ button { font: inherit; cursor: pointer; }
 
 /* ================= ТАРИФЫ ================= */
 .tariffs { position: relative; padding-top: 70px; overflow: hidden; }
-.tariffs__bg { position: absolute; inset: 0; background: url("../img/squares.svg") no-repeat 100% 0 / 600px auto; pointer-events: none; }
+.tariffs__bg { position: absolute; inset: 0; background: url("squares.svg") no-repeat 100% 0 / 600px auto; pointer-events: none; }
 .tariffs .container { position: relative; z-index: 1; }
 .tariffs .title { color: #000; }
 .plans { display: grid; gap: 30px; margin-top: 40px; }
@@ -236,7 +236,7 @@ button { font: inherit; cursor: pointer; }
 .marquee__row li { flex: 0 0 auto; margin-right: 10px; width: 175px; height: 88px; padding: 8px; display: grid; place-items: center; background: #fff; border: 1px solid #ececf2; }
 .marquee__row img { max-height: 100%; width: auto; max-width: 100%; object-fit: contain; }
 .marquee__row--2 { animation-direction: reverse; }
-/* --shift (ширина одного набора логотипов) и длительность задаёт js/main.js */
+/* --shift (ширина одного набора логотипов) и длительность задаёт main.js */
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(calc(var(--shift, 50%) * -1)); } }
 @media (prefers-reduced-motion: reduce) { .marquee__row { animation: none !important; } html { scroll-behavior: auto; } .menu, .submenu, .faq__a, .review { transition: none; } }
 
@@ -255,7 +255,7 @@ button { font: inherit; cursor: pointer; }
 
 /* ================= ФОРМА ================= */
 .contact { position: relative; overflow: hidden; background: linear-gradient(180deg, #080a18, #05060e); color: #fff; padding: 56px 0 44px; }
-.contact__deco { position: absolute; background: url("../img/pixel-d.svg") no-repeat center / contain; pointer-events: none; }
+.contact__deco { position: absolute; background: url("pixel-d.svg") no-repeat center / contain; pointer-events: none; }
 .contact__deco--top { width: 190px; height: 158px; left: 50%; top: -4px; transform: translateX(-30%); }
 .contact__inner { position: relative; z-index: 1; }
 .contact__title { font-size: 24px; line-height: 1.2; font-weight: 700; text-align: center; }
@@ -295,7 +295,7 @@ button { font: inherit; cursor: pointer; }
 .social a { display: grid; place-items: center; width: 32px; height: 32px; background: var(--red); border-radius: 4px; transition: background-color .2s; }
 .social a:hover { background: var(--red-dark); }
 .footer__text { position: relative; z-index: 1; margin-top: 18px; font-size: 16px; line-height: 1.45; max-width: 380px; }
-.footer__deco { position: absolute; right: -60px; bottom: -70px; width: 230px; height: 192px; background: url("../img/pixel-d.svg") no-repeat center / contain; }
+.footer__deco { position: absolute; right: -60px; bottom: -70px; width: 230px; height: 192px; background: url("pixel-d.svg") no-repeat center / contain; }
 
 /* =================================================
    ≥ 768px — планшет
